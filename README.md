@@ -10,6 +10,9 @@
   </p>
   <h2 align="center">ACCV 2026</h2>
   <div align="center">
+    <a href="https://huggingface.co/KeikiChen/HybridHOT"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-yellow" alt="Hugging Face Model"></a>
+  </div>
+  <div align="center">
     <img src="./assets/paper.png" alt="Logo" width="100%">
   </div>
 </p>
@@ -121,6 +124,17 @@ To change which GPUs to use, edit `CUDA_VISIBLE_DEVICES` and `--nproc_per_node` 
 
 You can change the parameters in `config/hot-sapiens-hyhot.yaml` to adjust the network training process.
 
+## Pretrained Weights
+Pretrained HybridHOT checkpoints are available on [🤗 Hugging Face](https://huggingface.co/keikiC/HybridHOT).
+
+| Model     | Backbone      | Checkpoint |
+|-----------|---------------|------------|
+| HybridHOT | Sapiens2-0.4B | [🤗 Download](https://huggingface.co/keikiC/HybridHOT) |
+
+Download the weights with:
+```bash
+hf download KeikiChen/HybridHOT --local-dir ./checkpoints
+```
 
 ## Evaluation
 If you want to evaluate the effect of the test set on a specific epoch, you can use the following command:
