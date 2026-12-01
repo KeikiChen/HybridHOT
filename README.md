@@ -10,7 +10,7 @@
   </p>
   <h2 align="center">ACCV 2026</h2>
   <div align="center">
-    <a href="https://huggingface.co/KeikiChen/HybridHOT"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-yellow" alt="Hugging Face Model"></a>
+    <a href="https://huggingface.co/keikiC/HybridHOT"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-yellow" alt="Hugging Face Model"></a>
   </div>
   <div align="center">
     <img src="./assets/paper.png" alt="Logo" width="100%">
